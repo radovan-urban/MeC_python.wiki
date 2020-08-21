@@ -26,4 +26,4 @@ FLIR FlyCapture Camera Setup Steps:
    cat /sys/module/usbcore/parameters/usbfs_memory_mb
    ******************************************************************
    If it fails to set to 1000 can manually one time set it with:
-   sudo sh -c 'echo 1000 > /sys/module/usbcore/parameters/usbfs_memory_mb'  THIS IS WHAT I USED EVERYTIME I SIGNED IN AS THE ABOVE FAILED FOR ME
+   ~$ sudo sh -c 'echo 1000 > /sys/module/usbcore/parameters/usbfs_memory_mb'  THIS IS WHAT I USED EVERYTIME I SIGNED IN AS THE ABOVE FAILED FOR ME
